@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?PowerDesigner signature="Workspace" version="16.7.1.6488"?>
+<!-- Veuillez ne pas modifier ce fichier -->
+
+<Workspace>
+	<Local Expanded="Yes" Selected="Yes">
+		<Model ID="{D2B6B0DD-7C43-422B-9FB5-E2334282888B}" Name="MCD gestion d&#39;académie" Type="{1E597170-9350-11D1-AB3C-0020AF71E433}" URL="MCD gestion d&#39;académie.mcd"/>
+		<Model ID="{A2DD08D2-D2A4-4AC2-9791-AC354D420CB9}" Name="MLD gestion d&#39;académie" Type="{5F45F978-C4F3-4E35-A3FC-AF3318663A0F}" URL="MLD gestion d&#39;académie.mld"/>
+	</Local>
+	<BrowserModule Name="Repository"/>
+</Workspace>
